@@ -5,8 +5,8 @@
   "scripts": {
     "android": "react-native run-android",
     "ios": "react-native run-ios",
-    "start": "react-native start",
-    "start:clean": "watchman watch-del-all && react-native start --reset-cache",
+    "start": "node init && react-native start",
+    "start:clean": "node init && watchman watch-del-all && react-native start --reset-cache",
     "test": "jest",
     "test:android": "detox test -c android.emu.debug",
     "lint": "eslint ."
