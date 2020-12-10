@@ -13,9 +13,9 @@
     "zksync": "link:../../sdk/zksync.js"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "watch": "tsc --watch",
-    "start": "node build/index.js",
+    "start": "node init && node build/index.js",
     "test": "f mocha -t 1000000 -r ts-node/register tests/**/*.test.ts",
     "fmt": "prettier --tab-width 4 --print-width 120 --parser typescript --write \"{src,tests}/*.ts\""
   },

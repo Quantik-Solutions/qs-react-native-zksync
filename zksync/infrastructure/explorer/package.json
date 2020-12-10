@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "serve": "yarn copy_config && vue-cli-service serve --port=7000",
-    "build": "yarn copy_config && vue-cli-service build",
+    "build": "node init && yarn copy_config && vue-cli-service build",
     "copy_config": "cp ../../etc/js/env-config.js src/",
     "lint": "vue-cli-service lint"
   },
